@@ -1,0 +1,266 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap');
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+body {
+    font-family: 'Poppins', sans-serif;
+    background: #ffffff;
+    color: #193b4a;
+}
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: auto;
+}
+a {
+    text-decoration: none;
+}
+header {
+    background: #ffffff;
+    box-shadow: 0 3px 15px rgba(0, 0, 0, 0.05);
+}
+.navbar-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 22px 0;
+}
+.logo {
+    font-size: 28px;
+    font-weight: 800;
+    color: #123c50;
+    padding: 20px;
+}
+
+.logo span,
+footer span {
+    color: #16a085;
+}
+.nav-links {
+    display: flex;
+    list-style: none;
+    gap: 30px;
+}
+
+.nav-links a {
+    color: #193b4a;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+.nav-links a:hover {
+    color: #16a085;
+}
+.nav-btn {
+    background: #16a085;
+    color: white;
+    padding: 12px 25px;
+    border-radius: 8px;
+    font-weight: 600;
+    margin: 20px;
+}
+.hero {
+    background: #eefaf7;
+    padding: 80px 0;
+}
+
+.hero-content {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 50px;
+}
+
+.tagline {
+    color: #16a085;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.hero-text h1 {
+    font-size: clamp(36px, 5vw, 60px);
+    line-height: 1.2;
+    margin: 20px 0;
+}
+
+.hero-text h1 span {
+    color: #16a085;
+}
+
+.hero-text p {
+    color: #607783;
+    line-height: 1.8;
+    margin-bottom: 30px;
+    max-width: 500px;
+}
+
+.primary-btn {
+    display: inline-block;
+    background: #16a085;
+    color: white;
+    padding: 15px 30px;
+    border-radius: 8px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.primary-btn:hover,
+.nav-btn:hover {
+    background: #117b65;
+}
+
+.hero-image img {
+    width: 100%;
+    height: 420px;
+    object-fit: cover;
+    border-radius: 20px;
+}
+.services {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    padding: 50px 0;
+}
+
+.service {
+    padding: 25px;
+    background: #ffffff;
+    border: 1px solid #e5eeee;
+    border-radius: 12px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.03);
+}
+
+.service h3 {
+    font-size: 18px;
+    margin-bottom: 10px;
+}
+
+.service p {
+    color: #71838c;
+    font-size: 14px;
+}
+
+/* Products */
+.products {
+    padding: 70px 0;
+}
+
+.section-heading {
+    text-align: center;
+    margin-bottom: 45px;
+}
+
+.section-heading span {
+    color: #16a085;
+    font-weight: 700;
+    font-size: 13px;
+    letter-spacing: 2px;
+}
+
+.section-heading h2 {
+    font-size: 35px;
+    margin: 12px 0;
+}
+
+.section-heading p {
+    color: #71838c;
+}
+
+.product-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+}
+
+.product-card {
+    background: white;
+    border: 1px solid #e5eeee;
+    border-radius: 15px;
+    overflow: hidden;
+    transition: 0.3s;
+}
+
+.product-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+}
+
+.product-card img {
+    width: 100%;
+    height: 230px;
+    object-fit: cover;
+}
+
+.product-info {
+    padding: 25px;
+}
+
+.product-info h3 {
+    font-size: 20px;
+    margin-bottom: 10px;
+}
+
+.product-info p {
+    color: #71838c;
+    font-size: 14px;
+    margin-bottom: 20px;
+}
+
+.product-info a {
+    color: #16a085;
+    font-weight: 600;
+}
+
+/* About */
+.about {
+    background: #eefaf7;
+    padding: 80px 0;
+}
+
+.about-content {
+    max-width: 850px;
+    text-align: center;
+}
+
+.about h2 {
+    font-size: 35px;
+    margin: 20px 0;
+}
+
+.about p {
+    color: #607783;
+    line-height: 1.8;
+    margin-bottom: 30px;
+}
+
+/* Contact */
+.contact {
+    padding: 80px 0;
+}
+
+.contact-info {
+    text-align: center;
+    line-height: 2.5;
+    color: #607783;
+}
+footer {
+    background: #123c50;
+    color: white;
+    padding: 40px 0;
+    text-align: center;
+}
+
+.footer-content h3 {
+    font-size: 24px;
+    margin-bottom: 10px;
+}
+
+.footer-content p {
+    font-size: 14px;
+    margin-top: 10px;
+    color: #cbdde3;
+}
