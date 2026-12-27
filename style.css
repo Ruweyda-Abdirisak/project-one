@@ -15,30 +15,35 @@ body {
     max-width: 1200px;
     margin: auto;
 }
+
 a {
     text-decoration: none;
 }
+
+/* Navbar */
 header {
     background: #ffffff;
     box-shadow: 0 3px 15px rgba(0, 0, 0, 0.05);
 }
-.navbar-container {
+
+.navbar {
     display: flex;
     justify-content: space-between;
     align-items: center;
     padding: 22px 0;
 }
+
 .logo {
     font-size: 28px;
     font-weight: 800;
     color: #123c50;
-    padding: 20px;
 }
 
 .logo span,
 footer span {
     color: #16a085;
 }
+
 .nav-links {
     display: flex;
     list-style: none;
@@ -54,13 +59,13 @@ footer span {
 .nav-links a:hover {
     color: #16a085;
 }
+
 .nav-btn {
     background: #16a085;
     color: white;
     padding: 12px 25px;
     border-radius: 8px;
     font-weight: 600;
-    margin: 20px;
 }
 .hero {
     background: #eefaf7;
